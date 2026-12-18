@@ -10,12 +10,7 @@ use Netgen\Layouts\Tests\Block\BlockDefinition\Integration\BlockTestCase;
 
 abstract class GalleryTestBase extends BlockTestCase
 {
-    public function hasCollection(): bool
-    {
-        return true;
-    }
-
-    public static function parametersDataProvider(): iterable
+    final public static function parametersDataProvider(): iterable
     {
         return [
             [
@@ -143,7 +138,7 @@ abstract class GalleryTestBase extends BlockTestCase
         ];
     }
 
-    public static function invalidParametersDataProvider(): iterable
+    final public static function invalidParametersDataProvider(): iterable
     {
         return [
             [
@@ -222,7 +217,7 @@ abstract class GalleryTestBase extends BlockTestCase
         ];
     }
 
-    protected function createBlockDefinitionHandler(): BlockDefinitionHandlerInterface
+    final protected function createBlockDefinitionHandler(): BlockDefinitionHandlerInterface
     {
         return new GalleryHandler(
             3,

@@ -6,13 +6,11 @@ namespace Netgen\Layouts\Standard\Tests\Block\BlockDefinition\Integration;
 
 use Netgen\Layouts\Block\BlockDefinition\BlockDefinitionHandlerInterface;
 use Netgen\Layouts\Standard\Block\BlockDefinition\Handler\MarkdownHandler;
-use Netgen\Layouts\Standard\Utils\Markdown;
 use Netgen\Layouts\Tests\Block\BlockDefinition\Integration\BlockTestCase;
-use Netgen\Layouts\Utils\HtmlPurifier;
 
 abstract class MarkdownTestBase extends BlockTestCase
 {
-    public static function parametersDataProvider(): iterable
+    final public static function parametersDataProvider(): iterable
     {
         return [
             [
@@ -54,7 +52,7 @@ abstract class MarkdownTestBase extends BlockTestCase
         ];
     }
 
-    public static function invalidParametersDataProvider(): iterable
+    final public static function invalidParametersDataProvider(): iterable
     {
         return [
             [
@@ -65,8 +63,8 @@ abstract class MarkdownTestBase extends BlockTestCase
         ];
     }
 
-    protected function createBlockDefinitionHandler(): BlockDefinitionHandlerInterface
+    final protected function createBlockDefinitionHandler(): BlockDefinitionHandlerInterface
     {
-        return new MarkdownHandler(new Markdown(new HtmlPurifier()));
+        return new MarkdownHandler();
     }
 }

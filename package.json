@@ -1,7 +1,7 @@
 {
     "name": "@netgen/layouts-standard",
     "description": "Netgen Layouts standard blocks and layouts",
-    "version": "1.4.0",
+    "version": "2.0.0",
     "repository": {
         "type": "git",
         "url": "https://github.com/netgen-layouts/layouts-standard.git"
@@ -38,6 +38,10 @@
         "photoswipe": "^5.3.4",
         "swiper": "^4.5.1"
     },
+    "resolutions": {
+        "minimatch": "^3.0.0",
+        "node-releases": "2.0.44"
+    },
     "scripts": {
         "dev": "webpack --mode=development",
         "prod": "webpack --mode=production",
@@ -61,5 +65,8 @@
             "last 2 Edge versions",
             "last 2 Opera versions"
         ]
+    },
+    "engines": {
+        "node": "^14"
     }
 }
