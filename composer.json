@@ -1,6 +1,6 @@
 {
     "name": "netgen/layouts-standard",
-    "description": "Netgen Layouts enables you to build and manage complex web pages in a simpler way and with less coding. This package provides a set of most used blocks and layouts for Netgen Layouts for building rich content websites.",
+    "description": "Exponential Platform Layouts enables you to build and manage complex web pages in a simpler way and with less coding. This package provides a set of most used blocks and layouts for Exponential Platform Layouts for building rich content websites.",
     "license": "MIT",
     "type": "symfony-bundle",
     "authors": [
