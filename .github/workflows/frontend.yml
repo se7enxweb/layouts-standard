@@ -36,6 +36,6 @@ jobs:
 
       - run: composer update --prefer-dist
 
-      - run: yarn install
+      - run: yarn install --ignore-engines
 
       - run: yarn run ${{ matrix.script }}
